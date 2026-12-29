@@ -84,19 +84,3 @@ This section defines the LS-DYNA Part IDs associated with the individual RVE con
 | top | Part ID of the upper compression plate. |
 | bottom | Part ID of the lower compression plate. |
 
-**Materials**
-
-Defines the correspondence between material Part IDs and their descriptive names.
-
-These names are used to identify and distinguish material phases during phase-specific post-processing.
-
-**Analysis**
-
-|     |     |
-| --- | --- |
-| **Parameter** |     | **Description** |
-| contact_tolerance |     | Tolerance used to identify nodes belonging to the compression plate contact surfaces. |
-| avalanche_threshold |     | Relative threshold used to identify the damage avalanche interval based on the damage rate. |
-| plateau_fraction |     | Fraction of the simulation time interval used to evaluate the final stress plateau. |
-| **Plotting**<br><br>**Parameter** | **Description** |     |
-| show_plots | If true, generated plots are displayed interactively. If false, figures are closed after being saved. |     |
